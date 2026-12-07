@@ -1,20 +1,43 @@
-# DamagerCloud Tap
+# DamagerCloud Homebrew Tap
 
-## How do I install packages?
+## note-docx-export
 
-`brew install damagercloud/tap/<package>`
+Установка CLI и skill для экспорта Obsidian/Markdown-заметок в DOCX:
 
-You can also run `brew tap damagercloud/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
+```bash
+brew install DamagerCloud/tap/note-docx-export
+note-docx-export install-skill --vault "/полный/путь/к/Obsidian/vault"
+```
 
-Or, in a `brew bundle` `Brewfile`:
+Для точного расчёта номеров страниц оглавления рекомендуется LibreOffice:
+
+```bash
+brew install --cask libreoffice
+```
+
+Исходный код и документация: <https://github.com/DamagerCloud/note-docx-export>.
+
+## Другие пакеты
+
+```bash
+brew install DamagerCloud/tap/<package>
+```
+
+Можно сначала добавить tap, затем устанавливать пакеты по короткому имени:
+
+```bash
+brew tap DamagerCloud/tap
+brew install <formula>
+```
+
+В `Brewfile`:
 
 ```ruby
-tap "damagercloud/tap"
+tap "DamagerCloud/tap"
 brew "<formula>"
 cask "<cask>"
 ```
 
-## Documentation
+## Документация
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+`brew help`, `man brew` и <https://docs.brew.sh>.
